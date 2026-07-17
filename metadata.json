@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Zenith Horizon Adventures",
+  "description": "Premium luxury travel and adventure tourism portal featuring custom itineraries, trekking expeditions, car rentals, and an interactive travel concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
